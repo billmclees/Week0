@@ -1,0 +1,55 @@
+h1 {
+    font-family: 'Product Sans', sans-serif;
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 5px;
+}
+
+h6 {
+    font-family: 'Product Sans', sans-serif;
+    text-align: center;
+    font-size: 10px;
+}
+
+.google-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+/*
+form {
+    width: 700px;
+    margin: 0 auto;
+}
+*/
+
+.form_A {
+    width: 700px;
+    margin: 0 auto;
+}
+
+.form_B {
+    width: 400px;
+    margin: left;
+}
+
+input[type="text"], textarea, select {
+  display: block;
+  border: 2px solid #a5a8ab; 
+  border-radius: 12px;
+  appearance: none;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+input[type="submit"], textarea, select {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }    
