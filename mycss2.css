@@ -1,0 +1,248 @@
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-weight: inherit;
+    font-style: inherit;
+    font-size: 100%;
+    vertical-align: baseline;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: 'Product Sans', sans-serif;
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 5px;
+}
+
+h6 {
+    font-family: 'Product Sans', sans-serif;
+    text-align: center;
+    font-size: 10px;
+}
+
+.google-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.form_A {
+    width: 700px;
+    margin: 0 auto;
+}
+
+.form_B {
+    width: 400px;
+    margin: left;
+}
+
+label {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-weight: inherit;
+    font-style: inherit;
+    font-size: 100%;
+    vertical-align: baseline;
+    text-decoration: none;
+}
+
+
+
+input[type="submit"], textarea, select {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+}
+
+input[type="text"] {
+    height: 25px;
+    font-size: 13px;
+    padding: 1px 8px;
+    border-radius: 1px;
+    border: 1px solid #d9d9d9;
+    border-top: 1px solid #c0c0c0;}
+
+div.cont1 div.allx{
+    float: left;
+    display: inline-block;
+    min-width: 367px;
+    height: 42px;
+    color: #222;
+    font-size: 13px;
+    line-height: 16px;
+    vertical-align: middle;
+}
+
+div.cont2{
+    height: 30px;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+div.cont3{
+    float: left;
+    display: inline-block;
+    min-width: 367px;
+    min-height: 41px;
+    vertical-align: middle;
+    width: 50%;
+}   
+
+div.all{
+    width: 100%;
+    clear: both;
+    float: left;
+    display: inline-block;
+    min-width: 360px;
+    margin: 0 0 8px 1%;
+    color: #555;
+    font-size: 11px;
+    padding-left: 5px;
+    vertical-align: middle;
+    position: relative;
+}
+
+div.all2{
+    clear: both;
+    display: flex;
+    width: 100%;
+}
+
+div.myappbar{
+    color: #d93025;
+    font-size: 20px;
+    margin: 25px 35px;
+}  
+
+div.line{
+    border-bottom: 1px solid #ebebeb;
+}
+
+div.bigboy{
+    max-width: 1140px;
+    min-width: 200px;
+    width: 96%;
+    margin: 40px 2% 0 45px;
+}
+
+div.junior{
+    float: left;
+    display: inline-block;
+    min-width: 167px;
+    min-height: 41px;
+    vertical-align: middle;
+    width: 50%;
+}
+
+div.junior2{
+    padding-right: 16px;
+}
+
+input.field1 {
+   border-radius: 1px;
+    border: 1px solid #d9d9d9;
+    border-top: 1px solid #c0c0c0;
+    font-size: 13px;
+    height: 25px;
+    padding: 1px 8px;
+}
+
+input:not([type="image" i], [type="range" i], [type="checkbox" i], [type="radio" i]) {
+    overflow-clip-margin: 0px !important;
+    overflow: clip !important;
+}
+
+input[type="text" i] {
+    padding-block: 1px;
+    padding-inline: 2px;
+}
+
+.button1{
+    float: left;
+    display: inline-block;
+    min-width: 167px;
+    min-height: 41px;
+    vertical-align: middle;
+    width: 50%;  
+}
+
+.button2{
+    border-radius: 2px;
+    cursor: default;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    margin-right: 16px;
+    height: 27px;
+    line-height: 27px;
+    min-width: 54px;
+    outline: 0;
+    padding: 0 8px;
+}
+
+.button2action {
+    box-shadow: none;
+    background-color: #4d90fe;
+    background-image: -webkit-linear-gradient(top, #4d90fe, #4787ed);
+    background-image: linear-gradient(top,#4d90fe,#4787ed);
+    border: 1px solid #3079ed;
+    color: #fff;
+}
+
+.button2more {
+    padding: 0 12px;
+}
+
+.another {
+    float: left;
+    display: inline-block;
+    width: 32%;
+    min-width: 160px;
+    margin: 0 0 8px 1%;
+    color: #555;
+    font-size: 11px;
+    padding-left: 5px;
+    vertical-align: middle;
+    position: relative;  
+}
+
+.another2 {
+    margin: 18px 0;
+    clear: both;
+    border-top: 1px solid #ebebeb;
+}
+
+div.rightA{
+    float: left;
+    display: inline-block;
+    width: 33%;
+    font-size: 13px;
+    font-weight: 700;
+    color: #777;
+    padding-left: 5px;
+    vertical-align: middle;
+}
+
+div.rightB{
+    height: 30px;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+div.zipper{
+    color: #666;
+    font-family: monospace;
+    font-size: 11px;
+    white-space: pre;
+}
+
+label{
+    min-width: 150px;
+}
